@@ -1,0 +1,14 @@
+# Do not upload secrets or local build output to Vercel
+.env*
+!.env.example
+node_modules
+.next
+.next-*
+.next-build
+*.tsbuildinfo
+*.log
+Dispatrix-handoff.zip
+DISPATRIX_SOURCE_FOR_CHATGPT.txt
+vercel-deploy.log
+deploy-to-vercel.cmd
+_to_delete

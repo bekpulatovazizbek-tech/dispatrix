@@ -1,0 +1,2 @@
+-- Migration: initial schema already applied on remote DB.
+-- This file is kept for reference only and contains no executable statements.
